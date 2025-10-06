@@ -1,0 +1,10 @@
+.product-main-box{
+	position: relative !important;
+}
+.service-box-content{
+  position: absolute !important;
+  bottom: 10px !important;
+}
+.product-main-box img{
+	width: 100% !important;
+}

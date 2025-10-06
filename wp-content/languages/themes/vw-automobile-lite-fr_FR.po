@@ -1,0 +1,438 @@
+# Translation of Themes - VW Automobile Lite in French (France)
+# This file is distributed under the same license as the Themes - VW Automobile Lite package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-01-12 10:21:54+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: fr\n"
+"Project-Id-Version: Themes - VW Automobile Lite\n"
+
+#. Theme Name of the theme
+#: style.css inc/block-patterns/block-patterns.php:16
+#, gp-priority: high
+msgid "VW Automobile Lite"
+msgstr "VW Automobile Lite"
+
+#: no-results.php:15
+msgid "Ready to publish your first post? Get started here."
+msgstr "Prêt à publier votre premier article ? Commencez ici."
+
+#. translators: %s: post title
+#: comments.php:31
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un commentaire sur &ldquo;%s&rdquo;"
+
+#: inc/logo-resizer.php:16
+msgid "Logo Size"
+msgstr "Taille de logo"
+
+#: inc/customizer.php:3129
+msgid "Docs"
+msgstr "Docs"
+
+#: inc/getting-started/getting-started.php:80
+msgid "Get Pro"
+msgstr "Passer Pro"
+
+#: inc/getting-started/getting-started.php:147
+msgid "All Access Theme Pass"
+msgstr "Passe d’accès à tous les thèmes"
+
+#: inc/getting-started/getting-started.php:146
+msgid "Custom Feature Addition"
+msgstr "Ajout de fonction personnalisée"
+
+#: inc/getting-started/getting-started.php:144
+msgid "Budget Friendly Value"
+msgstr "Valeur de budget amicale"
+
+#: inc/getting-started/getting-started.php:143
+msgid "Premium Membership"
+msgstr "Adhesion Premium"
+
+#: inc/getting-started/getting-started.php:142
+msgid "Custom Background, Colors, Header, Logo & Menu"
+msgstr "Arrière-plan, couleurs, en-tête, logo et menu personnalisés"
+
+#: inc/getting-started/getting-started.php:141
+msgid "Shortcodes"
+msgstr "Codes courts"
+
+#: inc/getting-started/getting-started.php:139
+msgid "Simple & Mega Menu Option"
+msgstr "Option de menu simple et Mega"
+
+#: inc/getting-started/getting-started.php:138
+msgid "Gallery"
+msgstr "Galerie"
+
+#: inc/getting-started/getting-started.php:137
+msgid "Section Google Font Choices"
+msgstr "Section de choix de polices Google"
+
+#: inc/getting-started/getting-started.php:136
+msgid "Section Enable / Disable"
+msgstr "Activer/désactiver la section"
+
+#: inc/getting-started/getting-started.php:135
+msgid "Exclusive Functionalities"
+msgstr "Fonctions exclusives"
+
+#: inc/getting-started/getting-started.php:134
+msgid "Secure and Optimized Code"
+msgstr "Code sécurisé et optimisé"
+
+#: inc/getting-started/getting-started.php:133
+msgid "Support 3rd Party Plugins"
+msgstr "Support d’extensions tierces"
+
+#: inc/getting-started/getting-started.php:132
+msgid "Woo-Commerce Compatibility"
+msgstr "Compatibilité WooCommerce"
+
+#: inc/getting-started/getting-started.php:131
+msgid "Latest WordPress Compatibility"
+msgstr "Compatibilité avec le dernier WordPress"
+
+#: inc/getting-started/getting-started.php:130
+msgid "Full Documentation"
+msgstr "Documentation complète"
+
+#: inc/getting-started/getting-started.php:123
+msgid "Page Templates & Layout"
+msgstr "Mise en page et modèle de page"
+
+#: inc/getting-started/getting-started.php:122
+msgid "Blog Templates & Layout"
+msgstr "Mise en page et modèles de blog"
+
+#: inc/getting-started/getting-started.php:121
+msgid "Contact us Page Template"
+msgstr "Modèle de page de contact"
+
+#: inc/getting-started/getting-started.php:119
+msgid "Home Page Template"
+msgstr "Modèle de page d’accueil"
+
+#: inc/customizer.php:1754
+msgid "3"
+msgstr "3"
+
+#: inc/getting-started/getting-started.php:118
+msgid "Template Pages"
+msgstr "Modèles de page"
+
+#: inc/getting-started/getting-started.php:117
+msgid "Number of Slides"
+msgstr "Nombre de diapositives"
+
+#: inc/getting-started/getting-started.php:115
+msgid "Social Media Links"
+msgstr "Liens de réseaux sociaux"
+
+#: inc/getting-started/getting-started.php:114
+msgid "Logo Upload"
+msgstr "Téléverser un logo"
+
+#: inc/getting-started/getting-started.php:113
+msgid "Responsive Design"
+msgstr "Conception responsive"
+
+#: inc/getting-started/getting-started.php:112
+msgid "Theme Customization"
+msgstr "Personnalisation de thème"
+
+#: inc/getting-started/getting-started.php:110
+msgid "Theme Features"
+msgstr "Fonctions du thème"
+
+#: inc/getting-started/getting-started.php:100
+msgid "Pro Documentation"
+msgstr "Documentation Pro"
+
+#: inc/getting-started/getting-started.php:99
+msgid "Live Demo"
+msgstr "Démo en direct"
+
+#: inc/getting-started/getting-started.php:107
+msgid "This spectacular premium Automobile WordPress Theme is made for the motor-heads. We have created our Automobile themes Stunning design with respect to the automotive industry. The frenzy for keeping our cars immaculate and shiny is well known. We assure you that it will be well reflected in our theme. As they are made with utilizing clean coding standards and it will function well with current WordPress version. It is built on the foundation of being responsive & user-friendly. This allows it to function at its optimal best across all platforms. This takes care of all the visitors and users, regardless of the source of traffic is being driven from."
+msgstr "Ce thème WordPress Automobile Premium est fait pour les moteurs. Nous avons créé nos thèmes Automobile avec une conception étonnante en ce qui concerne l'industrie automobile. La frénésie pour garder nos voitures Immaculée et brillante est bien connue. Nous vous assurons qu'elle sera bien reflétée dans notre thème. Comme ils sont faits avec l'utilisation de normes de codage propre il fonctionnera bien avec la version actuelle de WordPress. Il est construit sur une base responsive et conviviale. Cela lui permet de fonctionner à son meilleur sur toutes les plates-formes. Cela prend soin de tous les visiteurs et les utilisateurs, quelle que soit la source du trafic."
+
+#: inc/getting-started/getting-started.php:47
+msgid "Premium Theme Information"
+msgstr "Information du thème premium"
+
+#: inc/getting-started/getting-started.php:165
+#: inc/getting-started/getting-started.php:168
+msgid "Reviews"
+msgstr "Avis"
+
+#: inc/getting-started/getting-started.php:161
+msgid "Support Forum"
+msgstr "Forum de support"
+
+#: inc/getting-started/getting-started.php:79
+msgid "Customizing"
+msgstr "Personnalisation"
+
+#: functions.php:107 inc/customizer.php:3128
+#: inc/getting-started/getting-started.php:26
+#: inc/getting-started/getting-started.php:78
+msgid "Documentation"
+msgstr "Documentation"
+
+#: functions.php:108 inc/getting-started/getting-started.php:27
+msgid "Get Premium"
+msgstr "Passer au Premium"
+
+#: inc/getting-started/getting-started.php:4
+msgid "About VW Automobile Theme"
+msgstr "À propos du thème Automobile"
+
+#: inc/customizer.php:3121
+msgid "Upgrade Pro"
+msgstr "Passer à la version Pro"
+
+#: inc/typography/ctypo.php:130
+msgid "Paragraph Color"
+msgstr "Couleur de paragraphe"
+
+#: inc/typography/ctypo.php:27
+msgid "Typography"
+msgstr "Typographie"
+
+#: no-results.php:20
+msgid "Dont worry&hellip it happens to the best of us."
+msgstr "Ne vous inquiétez pas, cela arrive aux meileurs d’entre nous."
+
+#: inc/customizer.php:893
+msgid "Footer Section"
+msgstr "Section de pied"
+
+#: inc/customizer.php:251
+msgid "Add Timing"
+msgstr "Ajout d’horaires"
+
+#: inc/customizer.php:1386
+msgid "Four Columns"
+msgstr "Quatre colonnes"
+
+#: inc/customizer.php:1385
+msgid "Three Columns"
+msgstr "Trois colonnes"
+
+#: inc/customizer.php:1384 inc/customizer.php:2379
+msgid "One Column"
+msgstr "Une colonne"
+
+#. Template Name of the theme
+msgid "Custom Home"
+msgstr "Accueil personnalisé"
+
+#: template-parts/single-post-layout.php:73
+msgid "Previous post:"
+msgstr "Article précédent :"
+
+#: page-template/custom-home-page.php:64
+msgid "Previous"
+msgstr "Précédent"
+
+#: template-parts/single-post-layout.php:70
+msgid "Next post:"
+msgstr "Article suivant :"
+
+#: page-template/custom-home-page.php:68
+msgid "Next"
+msgstr "Suivant"
+
+#: template-parts/single-post-layout.php:65
+msgctxt "Parent post link"
+msgid "<span class=\"meta-nav\">Published in</span><span class=\"post-title\">%title</span>"
+msgstr "<span class=\"meta-nav\">Publié dans</span><span class=\"post-title\">%title</span>"
+
+#: template-parts/image-layout.php:32
+msgid "Edit"
+msgstr "Modifier"
+
+#: template-parts/image-layout.php:27
+msgid "Pages:"
+msgstr "Pages :"
+
+#: footer.php:69 sidebar.php:21
+msgid "Meta"
+msgstr "Méta"
+
+#: footer.php:57 sidebar.php:15
+msgid "Archives"
+msgstr "Archives"
+
+#: searchform.php:13
+msgctxt "submit button"
+msgid "Search"
+msgstr "Rechercher"
+
+#: inc/customizer.php:2541 no-results.php:17
+msgid "Sorry, but nothing matched your search terms. Please try again with some different keywords."
+msgstr "Désolé, mais rien ne correspond à votre recherche. Veuillez essayer à nouveau avec des mots différents."
+
+#: inc/customizer.php:1601 inc/customizer.php:1607 inc/customizer.php:1907
+#: inc/customizer.php:1913 inc/customizer.php:2266 inc/customizer.php:2272
+#: template-parts/content-audio.php:83 template-parts/content-audio.php:140
+#: template-parts/content-audio.php:196 template-parts/content-gallery.php:72
+#: template-parts/content-gallery.php:127
+#: template-parts/content-gallery.php:181 template-parts/content-image.php:62
+#: template-parts/content-image.php:111 template-parts/content-image.php:159
+#: template-parts/content-video.php:82 template-parts/content-video.php:139
+#: template-parts/content-video.php:195 template-parts/content.php:62
+#: template-parts/content.php:112 template-parts/content.php:161
+#: template-parts/grid-layout.php:65 template-parts/related-posts.php:83
+msgid "Read More"
+msgstr "Lire la suite"
+
+#: inc/customizer.php:2527 no-results.php:11
+msgid "Nothing Found"
+msgstr "Rien de trouvé"
+
+#: inc/customizer.php:3120
+msgid "VW Automobile Pro"
+msgstr "VW Automobile Pro"
+
+#: inc/customizer.php:1139
+msgid "Copyright Text"
+msgstr "Texte de copyright"
+
+#: inc/customizer.php:779
+msgid "Select Category to display Latest Post"
+msgstr "Sélection de catégorie pour afficher le dernier article"
+
+#: inc/customizer.php:755
+msgid "Title"
+msgstr "Titre"
+
+#: inc/block-patterns/block-patterns.php:36 inc/customizer.php:738
+msgid "Choose Us Section"
+msgstr "Section Nous choisir"
+
+#: inc/customizer.php:227
+msgid "Add Email"
+msgstr "Ajout d’e-mail"
+
+#: inc/customizer.php:203
+msgid "Add Phone Number"
+msgstr "Ajout de numéro de téléphone"
+
+#: inc/customizer.php:47
+msgid "Add Top Header Content here"
+msgstr "Ajoutez le contenu de heut d’en-tête ici"
+
+#: inc/customizer.php:46
+msgid "Topbar Section"
+msgstr "Section de barre haute"
+
+#: inc/customizer.php:421
+msgid "Select Slide Image Page"
+msgstr "Sélection d’image de page de diapositive"
+
+#: inc/getting-started/getting-started.php:116
+msgid "Slider Settings"
+msgstr "Réglages de diaporama"
+
+#: inc/customizer.php:1387
+msgid "Grid Layout"
+msgstr "Mise en page en grille"
+
+#: inc/customizer.php:1383 inc/customizer.php:2378 inc/customizer.php:2738
+#: inc/customizer.php:2767
+msgid "Right Sidebar"
+msgstr "Barre de droite"
+
+#: inc/customizer.php:1382 inc/customizer.php:2377 inc/customizer.php:2737
+#: inc/customizer.php:2766
+msgid "Left Sidebar"
+msgstr "Barre de gauche"
+
+#: inc/customizer.php:2347
+msgid "General Settings"
+msgstr "Réglages généraux"
+
+#: functions.php:182
+msgid "Footer Navigation 4"
+msgstr "Navigation de pied 4"
+
+#: functions.php:172
+msgid "Footer Navigation 3"
+msgstr "Navigation de pied 3"
+
+#: functions.php:162
+msgid "Footer Navigation 2"
+msgstr "Navigation de pied 2"
+
+#: functions.php:153 functions.php:163 functions.php:173 functions.php:183
+msgid "Appears on footer "
+msgstr "Apparaît dans le pied "
+
+#: functions.php:152
+msgid "Footer Navigation 1"
+msgstr "Navigation de pied 1"
+
+#: functions.php:133
+msgid "Appears on page sidebar"
+msgstr "Apparaît sur la barre de page"
+
+#: functions.php:132
+msgid "Page Sidebar"
+msgstr "Barre de page"
+
+#: functions.php:123
+msgid "Appears on blog page sidebar"
+msgstr "Apparaît sur la barre de page de blog"
+
+#: functions.php:122
+msgid "Blog Sidebar"
+msgstr "Barre de blog"
+
+#: functions.php:63
+msgid "Primary Menu"
+msgstr "Menu principal"
+
+#: comments.php:71
+msgid "Comments are closed."
+msgstr "Les commentaires sont fermés."
+
+#: image.php:34 image.php:61 image.php:87 image.php:113 image.php:141
+#: image.php:171 image.php:198 single.php:38 single.php:70 single.php:101
+#: single.php:132 single.php:165 single.php:200 single.php:232
+msgid "Page"
+msgstr "Page"
+
+#: image.php:33 image.php:60 image.php:86 image.php:112 image.php:140
+#: image.php:170 image.php:197 single.php:37 single.php:69 single.php:100
+#: single.php:131 single.php:164 single.php:199 single.php:231
+msgid "Next page"
+msgstr "Page suivante"
+
+#: image.php:32 image.php:59 image.php:85 image.php:111 image.php:139
+#: image.php:169 image.php:196 single.php:36 single.php:68 single.php:99
+#: single.php:130 single.php:163 single.php:198 single.php:230
+msgid "Previous page"
+msgstr "Page précédente"
+
+#: 404.php:17 inc/customizer.php:2507 no-results.php:22
+msgid "Back to Home Page"
+msgstr "Retour vers la page d’accueil"
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://www.vwthemes.com/"
+msgstr "https://www.vwthemes.com/"
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "VW Themes"
+msgstr "VW Themes"
